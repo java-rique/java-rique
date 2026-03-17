@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou [Fabio Henrique]!
+# 👋 Olá, eu sou Fabio Henrique!
 
 🎓 Estudante de programação apaixonado por desenvolvimento backend e tecnologia. Atualmente focado em projetos com **Java** e o framework **Spring Boot**.
 
