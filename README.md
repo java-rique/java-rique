@@ -14,7 +14,7 @@ Atualmente estou trabalhando e estudando as seguintes tecnologias:
 - 🛠️ **APIs REST**
 - 🗄️ **MySQL / PostgreSQL**
 - 📦 **JPA / Hibernate**
-- 🐘 **Docker** (em aprendizado)
+- 🐘 **Docker** 
 - 💻 **Git e GitHub**
 
 ---
